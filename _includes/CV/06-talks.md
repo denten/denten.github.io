@@ -275,15 +275,12 @@
   University, February 11, 2013.
 - "Hacking the Archive." New Media in Education Conference, Columbia University, February 1, 2013.
 
-### 2012
+### 2012 and Earlier
 
 - "Digital Humanities at Columbia." Integrative Graduate Education and Research Traineeship,
   Department of Computer Science, Columbia University, November 27, 2012.
 - "Growth and Decay of Shared Knowledge." Berkman Klein Center for Internet and Society,
   Harvard University, April 3, 2012.
-
-### 2011
-
 - "Reflections on the 'Laboratory' Paradigm in the Humanities." Berkman Klein Center for
   Internet and Society, Harvard University, December 13, 2011.
 - "Nothing Is at Stake, Everything Is at Stake: Literary Studies Today." Graduate Professional
@@ -294,19 +291,10 @@
   of Rochester, 2011.
 - "Recursive Encounters with Ourselves." Department of English and Comparative Literature,
   Columbia University, January 26, 2011.
-
-### 2010
-
 - "The Tyranny of Literature." Thinking with Technology Workshop, Harvard Humanities Center,
   November 15, 2010.
-
-### 2009
-
 - "Order on Display: The Aesthetics of Soviet Data Visualization." Conference paper, AAASS
   Annual Convention, Boston, November 12, 2009.
-
-### 2006
-
 - "The Birth of Non-Fiction." Slavic Languages and Literatures Colloquium, Harvard University,
   October 2006.
 

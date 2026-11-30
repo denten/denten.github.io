@@ -1,5 +1,12 @@
 ## Selected Talks, Workshops & Conferences
 
+### 2027
+
+- "The Fictions of a Collective Imagination." Seventh Annual Sungkyun International Cultural
+  Studies Forum: Riding the Waves of the AI Transformation, Sungkyunkwan University, Seoul,
+  January 7–8, 2027.
+  [Program](https://dennistenen.com/assets/posters/skku-sics-forum-2027.jpg).
+
 ### 2026
 
 - "Emergent Style in Generative Fiction." International Symposium on Intelligence Humanities:

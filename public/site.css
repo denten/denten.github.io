@@ -1,6 +1,7 @@
 /* dennistenen.com: the whole site's style. No framework. */
 
 :root {
+  color-scheme: light;
   --bg: #fdfcfa;
   --ink: #1c1b19;
   --muted: #6e6a64;
@@ -11,18 +12,6 @@
   --serif: "Crimson Pro", "Iowan Old Style", Georgia, serif;
   --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --measure: 40rem;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #171615;
-    --ink: #e9e6e1;
-    --muted: #a19b93;
-    --rule: #34312d;
-    --accent: #ff7b6e;
-    --link: #e9e6e1;
-    --link-line: #5d5851;
-  }
 }
 
 *, *::before, *::after { box-sizing: border-box; }

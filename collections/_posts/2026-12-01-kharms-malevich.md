@@ -29,7 +29,7 @@ Peh will welcome your quill,
 Trr—your wishes, and your gaunt memory, Agalthon.
 
 Hey, Kazimir! Where’s your desk?  
-It is gone. As is desire, Trr.  
+It’s gone. As is desire, Trr.  
 Hey, Kazimir! Where is your dear friend?  
 She’s gone too. Even the inkwell forgot, Peh.
 

@@ -40,7 +40,7 @@ Trr and Peh—the memory’s halted flow.
 
 "Isn't that something," you say.  Your memory, Agalthon.  
 Here you stand, parting the mist with your hands.  
-Your face dims, the pride’s distorted gaze  
+Your face dims, pride’s distorted gaze  
 Your memory and your wishes fade, Trr.
 
 </div>

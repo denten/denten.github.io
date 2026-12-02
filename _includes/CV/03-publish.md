@@ -2,8 +2,8 @@
 
 ### Books
 
-1. "Author Function: Literary Labor in the History of Machine Intelligence." Under review at University
-   of Chicago Press, 2026.
+1. *Author Function: Literary Labor in the History of Machine Intelligence*. Forthcoming with
+   University of Chicago Press, 2027.
 1. *Literary Theory for Robots: How Computers Learned to Write*. W. W. Norton, 2024.
 1. *[Plain Text: The Poetics of Computation](http://www.sup.org/books/title/?id=26821)*.
    Stanford University Press, 2017. Reviewed in [*Critical

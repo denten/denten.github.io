@@ -18,14 +18,15 @@ layout: default
   </div>
 </div>
 
-## Short Bio (74 words):
+## Short Bio (79 words):
 
 > Dennis Yi Tenen is a Professor of English and Comparative Literature at Columbia University
 > and a software engineer. He directs the [Narrative Intelligence Lab][12], where he studies
 > collective storytelling by collective means. His new book, *Author Function:
 > Literary Labor in the History of Machine Intelligence*, is forthcoming with the University of
-> Chicago Press in 2027. His recent work includes [*Literary Theory for Robots*][11] (Norton, 2024)
-> and "The Standardization of Fast Fiction" (*Computational Humanities Research*).
+> Chicago Press in 2027. His recent work includes [*Literary Theory for Robots*][11] (Norton, 2024),
+> "The Standardization of Fast Fiction" (*Computational Humanities Research*), and "Anatomy of
+> Vaccine Hesitancy" (*Narrative*).
 
 ## Longer Bio (148 words):
 

@@ -53,8 +53,9 @@
 
 #### Professional Service
 
-- Book manuscript reviews for Cambridge, Columbia, Duke, Exter, MIT, University of Michigan, Palgrave
-Macmillan, Princeton, Stanford, Ubiquity, and W.W. Norton presses.
+- Book manuscript reviews for Bloomsbury (1), Cambridge (1), University of Chicago (1), Columbia (1),
+Duke (1), Exeter (1), MIT (2), University of Michigan (1), Palgrave Macmillan (1), Peter Lang (1),
+Princeton (1), Stanford (2), Ubiquity (1), and W.W. Norton (1) presses.
 - Article manuscript review for *archipelagos journal*, the *Association of Computational
 Linguistics* (ACL); *Computational Culture*; *Communication Theory*; *Critical AI*; *Digital
 Humanities Quarterly* (DHQ); *Digital Scholarship in the Humanities* (DSH); *Digital Studies /

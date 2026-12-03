@@ -2,6 +2,10 @@
 
 ### 2027
 
+- "The Standardization of Fast Fiction." Center for Spatial and Textual Analysis (CESTA),
+  Stanford University, January 14, 2027.
+- "Propp's Morphology in the Archives." Digital Humanities in Slavic Studies, Division of
+  Literatures, Cultures, and Languages, Stanford University, January 13, 2027.
 - "The Fictions of a Collective Imagination." Seventh Annual Sungkyun International Cultural
   Studies Forum: Riding the Waves of the AI Transformation, Sungkyunkwan University, Seoul,
   January 7–8, 2027.

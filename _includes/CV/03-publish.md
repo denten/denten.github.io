@@ -16,6 +16,9 @@
 
 ### Journal Articles and Conference Proceedings
 
+1. "Vice City Bangla: Patching and Play in the Early 2000s of India." Under review at *Digital
+   Creativity*, special issue on Interactive Digital Narratives: Creativity, Theory, and
+   Emerging Practices, September 2026.
 1. "The Standardization of Fast Fiction: Protocol." Et al. In *Proceedings of
    Computational Humanities Research 2027*, Anthology of Computers and the Humanities
    (forthcoming).
@@ -94,9 +97,6 @@
 
 1. "Text Reuse in the Pulp Magazine Archive: Methods." Registered protocol under review at
    *Computational Humanities Research*, September 2026.
-1. "Vice City Bangla: Patching and Play in the Early 2000s of India." Under review at *Digital
-   Creativity*, special issue on Interactive Digital Narratives: Creativity, Theory, and
-   Emerging Practices, September 2026.
 1. "The Standardization of Fast Fiction." Et al. Under review at *Computational Humanities
    Research*.
 1. "Ghost Writer." Book manuscript in progress.

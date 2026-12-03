@@ -4,7 +4,17 @@
 
 1. *Author Function: Literary Labor in the History of Machine Intelligence*. Forthcoming with
    University of Chicago Press, 2027.
-1. *Literary Theory for Robots: How Computers Learned to Write*. W. W. Norton, 2024.
+1. *Literary Theory for Robots: How Computers Learned to Write*. W. W. Norton, 2024. Reviewed in
+   [*Publishers Weekly*](https://www.publishersweekly.com/9780393882186) (November 2023),
+   [*Kirkus Reviews*](https://www.kirkusreviews.com/book-reviews/dennis-yi-tenen/literary-theory-for-robots/),
+   [*New York Times Book Review*](https://web.archive.org/web/20240218015149/https://www.nytimes.com/2024/02/07/books/review/literary-theory-for-robots-dennis-yi-tenen.html)
+   (February 2024),
+   [*The Washington Post*](https://www.washingtonpost.com/books/2024/02/08/literary-theory-robots-tenen-review/)
+   (February 2024),
+   [*The Baffler*](https://web.archive.org/web/20240228215439/https://thebaffler.com/latest/critique-of-artificial-reason-michaels)
+   (February 2024), and the
+   [*Chicago Tribune*](https://www.chicagotribune.com/2024/03/16/biblioracle-literary-theory-for-robots-dennis-yi-tenen/)
+   (March 2024).
 1. *[Plain Text: The Poetics of Computation](http://www.sup.org/books/title/?id=26821)*.
    Stanford University Press, 2017. Reviewed in [*Critical
    Inquiry*](https://web.archive.org/web/20190322221432/https://criticalinquiry.uchicago.edu/n._katherine_hayles_reviews_plain_text)
@@ -12,7 +22,8 @@
    [*Leonardo*](https://web.archive.org/web/20171126230920/https://www.leonardo.info/review/2017/10/review-of-plain-text-the-poetics-of-computation)
    (October 2017),
    [*Los Angeles Review of Books*](https://web.archive.org/web/20171126230526/https://lareviewofbooks.org/article/computation-de-texte/)
-   (November 2017), and *Textual Practice* (July 2018).
+   (November 2017), and [*Textual
+   Practice*](https://www.tandfonline.com/doi/full/10.1080/0950236X.2018.1496662) (July 2018).
 
 ### Journal Articles and Conference Proceedings
 

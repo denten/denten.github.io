@@ -9,15 +9,18 @@ cover: "/assets/images/plain-text-cover.jpg"
 layout: book
 reviews:
   - source: "James Edward Draney, Los Angeles Review of Books"
+    link: https://web.archive.org/web/20171126230526/https://lareviewofbooks.org/article/computation-de-texte/
     quote: |
         Lucid and legible map to our often vertiginous computational climate.
 
   - source: "N. Katherine Hayles, Critical Inquiry"
+    link: https://web.archive.org/web/20190322221432/https://criticalinquiry.uchicago.edu/n._katherine_hayles_reviews_plain_text
     quote: |
         A clear, forceful case for computational poetics as a necessary literary practice
         in the digital age.
 
   - source: "Jan Baetens, Leonardo"
+    link: https://web.archive.org/web/20171126230920/https://www.leonardo.info/review/2017/10/review-of-plain-text-the-poetics-of-computation
     quote: |
         A vibrant call to rethink the two culture debate in broad cultural and political
         terms.

@@ -44,7 +44,7 @@ reviews:
 
   - source: "*The Washington Post*"
     date: "01/01/2024"
-    link: https://web.archive.org/save/https://www.washingtonpost.com/books/2024/02/08/literary-theory-robots-tenen-review/
+    link: https://www.washingtonpost.com/books/2024/02/08/literary-theory-robots-tenen-review/
     quote: |
         Literary Theory for Robots helps us recognize that over time, the seemingly extraordinary
         fades into the ordinary, becoming yet another tool through which we think and write in
@@ -52,7 +52,7 @@ reviews:
 
   - source: "John Warner, *Chicago Tribune*"
     date: "01/01/2024"
-    link: https://web.archive.org/save/https://www.chicagotribune.com/2024/03/16/biblioracle-literary-theory-for-robots-dennis-yi-tenen/
+    link: https://www.chicagotribune.com/2024/03/16/biblioracle-literary-theory-for-robots-dennis-yi-tenen/
     quote: |
         Through his use of history and philosophy, Yi Tenen reminds us that technology cannot
         exist independently of its creators and users, and ultimately it is we humans who hold the

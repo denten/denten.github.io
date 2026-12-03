@@ -16,9 +16,9 @@
 
 ### Journal Articles and Conference Proceedings
 
-1. "Vice City Bangla: Patching and Play in the Early 2000s of India." Under review at *Digital
-   Creativity*, special issue on Interactive Digital Narratives: Creativity, Theory, and
-   Emerging Practices, September 2026.
+1. "Vice City Bangla: Nostalgia for Infrastructure." With Samya Brata Roy, Julia Meghan Walton,
+   and Quynh Hai Luong. Under review at *Digital Creativity*, special issue on Interactive
+   Digital Narratives: Creativity, Theory, and Emerging Practices, September 2026.
 1. "The Standardization of Fast Fiction: Protocol." Et al. In *Proceedings of
    Computational Humanities Research 2027*, Anthology of Computers and the Humanities
    (forthcoming).

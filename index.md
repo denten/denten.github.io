@@ -40,9 +40,9 @@ layout: default
 >
 > He is also the author of [*Plain Text: The Poetics of Computation*][3] (Stanford, 2017);
 > *Author Function: Literary Labor in the History of Machine Intelligence* is forthcoming with the
-> University of Chicago Press in 2027. A long-time affiliate of
-> Columbia's Data Science Institute, he was formerly a Microsoft engineer in the Windows group and
-> a fellow at the Berkman Center for Internet and Society.
+> University of Chicago Press in 2027. A long-time
+> affiliate of Columbia's Data Science Institute, he previously worked at Microsoft in the Windows
+> group and was a fellow at the Berkman Center for Internet and Society.
 
 
 [1]: http://english.columbia.edu

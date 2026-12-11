@@ -14,7 +14,7 @@ categories:
 Halting memory's flow,  
 You stare as pride distorts your gaze.  
 Kazimir is your name,  
-Watching the redemptive dawn—  
+Watching the redemptive dusk—  
 Your mountain torn,  
 Your figure unrestrained.
 

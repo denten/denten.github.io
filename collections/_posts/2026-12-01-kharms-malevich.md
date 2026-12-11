@@ -51,7 +51,7 @@ Dennis Yi Tenen.
 
 ## Note from the translator
 
-Kharms is difficult to translate. The poem leans on sound and on invented words (Peh, Trr,
+Kharms is difficult to translate. The poem leans on sound and invented words (Peh, Trr,
 Agalthon) that explain themselves no better in Russian than they do in English, and its
 grammar is bent on purpose. I have taken liberties with the literal sense to keep the sound of
 the poem and the feeling it leaves: a sadness beyond words, carried with an absurd stoicism.

@@ -55,6 +55,7 @@ Kharms is difficult to translate. The poem leans on sound and on invented words 
 Agalthon) that explain themselves no better in Russian than they do in English, and its
 grammar is bent on purpose. I have taken liberties with the literal sense to keep the sound of
 the poem and the feeling it leaves: a sadness beyond words, carried with an absurd stoicism.
+Rendered in a loose accentual line, of the kind common to Frost or Auden.
 
 For a close reading of the original, see Robin Milner-Gulland and Olga Soboleva, "[Стихотворение
 Хармса 'На смерть Казимира Малевича'](https://eprints.lse.ac.uk/68272)," *Voprosy literatury*,

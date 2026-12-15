@@ -21,13 +21,12 @@ out soon at University of Chicago Press.
 I include the following disclosure at the end of my manuscript, which I now believe should
 cover all of my intellectual output:
 
-> This work was written using contemporary digital writing tools, including spelling and
-grammar checkers, reference management software, search engines, and, on a limited basis, large
-language models. Such systems were used as editorial and exploratory aids: to interrogate
-thought, identify turgid prose, test alternative formulations, summarize notes, discuss
-methodological alternatives, and assist with formatting. They were not used to generate claims
-or historical evidence. All sources were selected and verified by the author, who takes
-responsibility for the study design, interpretations, and conclusions.
+> This work was written under "human first, human last" principles, meaning that I take
+responsibility for all information going in and out of the project. I take credit for primary
+ideation, study design, literature review, archival research, analysis, authorship,
+interpretation, and conclusions. The use of AI tools is limited to routine preprocessing,
+search, code automation, mechanical checks of code and data, document preparation, and
+surface-level editorial assistance.
 
 > Given that this study examines the history of literary automation, distributed cognition,
 and machine-assisted authorship, the writing process itself reflects the continuity between

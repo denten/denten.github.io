@@ -37,23 +37,23 @@
 1. "Anatomy of Vaccine Hesitancy: Folk Skepticism as Worldview in the Language and Rhetoric of
    Online Communities." With Arden Hegele, Rishi Goyal, and Elena Fratto. *Narrative*
    (forthcoming). Accepted August 2026.
-1. "Author—Anonymous and Distributed." *New Techno Humanities* 4, no. 1 (2024).
-1. "Distributed Agency in the Novel." *New Literary History* 54, no. 1 (2022): 903–937.
-1. "The Emergence of American Formalism." *Modern Philology* 117, no. 2 (November 2019):
+1. "[Author—Anonymous and Distributed](https://academiccommons.columbia.edu/doi/10.7916/hwkh-7012)." *New Techno Humanities* 4, no. 1 (2024).
+1. "[Distributed Agency in the Novel](https://academiccommons.columbia.edu/doi/10.7916/m7xd-2q67)." *New Literary History* 54, no. 1 (2022): 903–937.
+1. "[The Emergence of American Formalism](https://academiccommons.columbia.edu/doi/10.7916/d8-8spe-nn29)." *Modern Philology* 117, no. 2 (November 2019):
    257–283.
-1. "Toward a Computational Archaeology of Fictional Space." *New Literary History* 49, no. 1
+1. "[Toward a Computational Archaeology of Fictional Space](https://academiccommons.columbia.edu/doi/10.7916/D8QC1M5D)." *New Literary History* 49, no. 1
    (2018): 119–147.
 1. "[Laminate Text: The Strata of Digital Inscription](http://amodern.net/article/laminate-text/)."
    *Amodern* (December 2017).
 1. "[Unintelligent Design](http://boundary2.dukejournals.org/content/44/2/145.abstract)."
    *boundary 2* 44, no. 2 (May 2017): 145–156.
-1. "[Book Piracy as Peer Preservation](http://computationalculture.net/article/book-piracy-as-peer-preservation)."
+1. "[Book Piracy as Peer Preservation](https://academiccommons.columbia.edu/doi/10.7916/D8W66JHS)."
    Primary author, with Maxwell Foxman. *Computational Culture* 4 (2014).
 1. "[Sustainable Authorship in Plain Text Using Pandoc and Markdown](http://programminghistorian.org/lessons/sustainable-authorship-in-plain-text-using-pandoc-and-markdown)."
    Primary author, with Grant Wythoff. *The Programming Historian* (2014). Translated into
    Spanish by Víctor Gayol as "[Escritura sostenible en texto plano usando Pandoc y
    Markdown](http://programminghistorian.org/es/lecciones/escritura-sostenible-usando-pandoc-y-markdown)."
-1. "[Stalin's PowerPoint](http://muse.jhu.edu/journals/modernism-modernity/v021/21.1.tenen.html)."
+1. "[Stalin's PowerPoint](https://academiccommons.columbia.edu/doi/10.7916/D84F1NWN)."
    *Modernism/modernity* 21, no. 1 (2014): 253–267.
 1. "Three Notes on *Mary*." *The Nabokovian* 46 (2001): 24–25.
 

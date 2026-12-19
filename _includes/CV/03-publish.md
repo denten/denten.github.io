@@ -64,13 +64,13 @@
 1. "Anonymous, Massively Collaborative, Trans-human." In *Rethinking Authorship in Comparative
    and Historical Perspectives* [in Japanese], edited by Haruo Shirane and Tomi Suzuki. Iwanami
    Shoten, 2022.
-1. "Reading Platforms: A Concise History of the Electronic Book." In *The Unfinished Book*,
+1. "[Reading Platforms: A Concise History of the Electronic Book](https://academiccommons.columbia.edu/doi/10.7916/d8-6ebr-b673)." In *The Unfinished Book*,
    edited by Alexandra Gillespie and Deidre Shauna Lynch. Oxford University Press, 2021.
 1. "Archive." In *Literature: An Introduction to Theory and Analysis*, edited by Mads Rosendahl
    Thomsen et al., 299–310. Bloomsbury, 2017.
 1. "Visual-Quantitative Approaches to the Intellectual History of the Field." In *Futures of
    Comparative Literature*, edited by Ursula K. Heise et al., 258–266. Routledge, 2017.
-1. "Critical Computing in the Humanities." With John Simpson and Phillip Polefrone. In *Doing
+1. "[Critical Computing in the Humanities](https://academiccommons.columbia.edu/doi/10.7916/D8XS672D)." With John Simpson and Phillip Polefrone. In *Doing
    Digital Humanities: Practice, Training and Research*, edited by Ray Siemens et al., 85–103.
    Routledge, 2016.
 1. "Blunt Instrumentalism." In *Debates in the Digital Humanities 2016*, edited by Matthew K.

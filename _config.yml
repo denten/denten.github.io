@@ -22,6 +22,7 @@ collections:
 
 # Required if you want to move pages into a separate directory
 include: ['_pages']
+exclude: ['MISSION_STATEMENT.md']
 relative_permalinks: false
 
 author:
